@@ -54,24 +54,24 @@ export default async function VillaPage({ params }: P) {
           </div>
         </div>
         <aside className="md:col-span-4">
-          <div className="sticky top-28 bg-jungle p-8 text-stone">
+          <div className="sticky top-28 border-t-2 border-gold bg-white p-8 text-ink shadow-xl">
             <h2 className="font-display text-3xl">Book direct</h2>
-            <p className="mt-3 text-sm text-stone/70">
+            <p className="mt-3 text-sm text-ink/70">
               Best rate guarantee when you reserve on our website.
             </p>
             <a
               href={BOOK}
-              className="mt-6 block bg-brass py-3 text-center text-sm font-medium text-jungle"
+              className="mt-6 block bg-gold py-3 text-center text-sm font-medium text-ink transition hover:bg-ink hover:text-cream"
             >
               Check availability
             </a>
             <a
               href={WA}
-              className="mt-3 block border border-stone/40 py-3 text-center text-sm"
+              className="mt-3 block border border-ink/30 py-3 text-center text-sm transition hover:bg-ink hover:text-cream"
             >
               Ask on WhatsApp
             </a>
-            <p className="mt-6 text-xs text-stone/60">
+            <p className="mt-6 text-xs text-ink/60">
               Check-in from 2 PM until midnight. Check-out at noon.
             </p>
           </div>
@@ -96,10 +96,10 @@ export default async function VillaPage({ params }: P) {
                 sizes="50vw"
                 className="object-cover transition duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-jungle/85 to-transparent" />
-              <div className="absolute bottom-0 p-6 text-stone">
+              <div className="absolute inset-0 bg-gradient-to-t from-cocoa/85 to-transparent" />
+              <div className="absolute bottom-0 p-6 text-cream">
                 <p className="font-display text-3xl">{o.name}</p>
-                <p className="text-sm text-stone/75">{o.tagline}</p>
+                <p className="text-sm text-cream/75">{o.tagline}</p>
               </div>
             </Link>
           ))}

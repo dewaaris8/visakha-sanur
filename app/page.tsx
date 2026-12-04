@@ -29,7 +29,7 @@ const perks = [
 export default function Home() {
   return (
     <main>
-      <section className="relative h-[100svh] min-h-[640px] overflow-hidden bg-jungle">
+      <section className="relative h-[100svh] min-h-[640px] overflow-hidden bg-cocoa">
         <Image
           src={L.pool}
           alt="Visakha Sanur pool at dusk"
@@ -38,18 +38,18 @@ export default function Home() {
           sizes="100vw"
           className="hero-drift object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-jungle/90 via-jungle/20 to-jungle/40" />
-        <div className="absolute bottom-0 left-0 max-w-3xl px-6 pb-16 text-stone md:px-12 md:pb-24">
+        <div className="absolute inset-0 bg-gradient-to-t from-cocoa/90 via-cocoa/20 to-cocoa/40" />
+        <div className="absolute bottom-0 left-0 max-w-3xl px-6 pb-16 text-cream md:px-12 md:pb-24">
           <h1 className="font-display text-5xl leading-[1.05] md:text-7xl">
             A quiet Balinese sanctuary in Sanur
           </h1>
-          <p className="mt-6 max-w-md text-stone/80">
+          <p className="mt-6 max-w-md text-cream/80">
             18 accommodation units, a pool, a restaurant and a spa. Ten minutes
             on foot from Mertasari Beach.
           </p>
           <a
             href={BOOK}
-            className="mt-8 inline-block bg-brass px-8 py-3 text-sm font-medium text-jungle transition hover:bg-stone"
+            className="mt-8 inline-block bg-gold px-8 py-3 text-sm font-medium text-cocoa transition hover:bg-cream"
           >
             Check availability
           </a>
@@ -78,7 +78,7 @@ export default function Home() {
               className="object-cover"
             />
           </div>
-          <div className="relative -mt-16 ml-auto aspect-[3/2] w-[55%] overflow-hidden border-8 border-stone">
+          <div className="relative -mt-16 ml-auto aspect-[3/2] w-[55%] overflow-hidden border-8 border-cream">
             <Image
               src={L.garden}
               alt="Garden"
@@ -90,7 +90,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-jungle py-24 text-stone md:py-36">
+      <section className="bg-sand py-24 text-ink md:py-36">
         <div className="mx-auto max-w-7xl px-6 md:px-12">
           <h2 className="max-w-2xl font-display text-4xl md:text-6xl">
             Three ways to stay
@@ -137,20 +137,20 @@ export default function Home() {
                   <h3 className="font-display text-4xl md:text-5xl">
                     {v.name}
                   </h3>
-                  <p className="mt-5 max-w-md leading-relaxed text-stone/75">
+                  <p className="mt-5 max-w-md leading-relaxed text-ink/70">
                     {v.intro}
                   </p>
-                  <dl className="mt-6 grid grid-cols-3 gap-4 border-y border-stone/15 py-4 text-sm">
+                  <dl className="mt-6 grid grid-cols-3 gap-4 border-y border-ink/15 py-4 text-sm">
                     {v.stats.slice(0, 3).map(([a, b]) => (
                       <div key={b}>
                         <dt className="font-display text-2xl">{a}</dt>
-                        <dd className="text-stone/60">{b}</dd>
+                        <dd className="text-ink/60">{b}</dd>
                       </div>
                     ))}
                   </dl>
                   <Link
                     href={`/${v.slug}`}
-                    className="mt-8 inline-block border-b border-brass pb-1 text-sm text-brass"
+                    className="mt-8 inline-block border-b border-bronze pb-1 text-sm text-bronze"
                   >
                     See the {v.name}
                   </Link>
@@ -166,8 +166,8 @@ export default function Home() {
           A closer look
         </h2>
         <Gallery
-          images={closer}
           showViewAll={false}
+          images={closer}
           layout="mosaic"
           alt="Visakha Sanur"
         />
@@ -206,32 +206,32 @@ export default function Home() {
 
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-24 md:grid-cols-4 md:px-12">
         {perks.map(([t, d]) => (
-          <div key={t} className="border-t border-brass pt-5">
+          <div key={t} className="border-t border-gold pt-5">
             <h3 className="font-display text-2xl">{t}</h3>
             <p className="mt-2 text-sm leading-relaxed text-ink/70">{d}</p>
           </div>
         ))}
       </section>
 
-      <section className="relative overflow-hidden bg-jungle text-stone">
+      <section className="relative overflow-hidden bg-sand text-ink">
         <Image
           src={L.pool2}
           alt=""
           fill
           sizes="100vw"
-          className="object-cover opacity-40"
+          className="object-cover opacity-60"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-jungle via-jungle/80 to-jungle/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-sand via-sand/90 to-sand/40" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 md:grid-cols-12 md:px-12 md:py-32">
           <div className="md:col-span-6">
             <h2 className="font-display text-4xl leading-tight md:text-5xl">
               Plan your stay
             </h2>
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-stone/75">
+            <p className="mt-5 max-w-md text-sm leading-relaxed text-ink/70">
               Arrive when it suits you. Early check-in and late check-out are
               available on request, subject to availability.
             </p>
-            <dl className="mt-12 grid grid-cols-3  border-stone/20 text-center">
+            <dl className="mt-12 grid grid-cols-3 border-y border-ink/15 text-center">
               {[
                 ["2 PM", "Check-in from, until midnight"],
                 ["12 PM", "Check-out"],
@@ -239,34 +239,32 @@ export default function Home() {
               ].map(([a, b], i) => (
                 <div
                   key={b}
-                  className={`px-3 py-8 ${i ? "border-l border-stone/20" : ""}`}
+                  className={`px-3 py-8 ${i ? "border-l border-ink/15" : ""}`}
                 >
-                  <dt className="font-display text-3xl text-brass md:text-4xl">
+                  <dt className="font-display text-3xl text-bronze md:text-4xl">
                     {a}
                   </dt>
-                  <dd className="mt-2 text-xs leading-snug text-stone/65">
-                    {b}
-                  </dd>
+                  <dd className="mt-2 text-xs leading-snug text-ink/60">{b}</dd>
                 </div>
               ))}
             </dl>
             <div className="mt-10 flex flex-wrap gap-4">
               <a
                 href={BOOK}
-                className="bg-brass px-8 py-3 text-sm font-medium text-jungle transition hover:bg-stone"
+                className="bg-gold px-8 py-3 text-sm font-medium text-ink transition hover:bg-ink hover:text-cream"
               >
                 Book now
               </a>
               <a
                 href={WA}
-                className="border border-stone/50 px-8 py-3 text-sm transition hover:bg-stone hover:text-jungle"
+                className="border border-ink/40 px-8 py-3 text-sm transition hover:bg-ink hover:text-cream"
               >
                 WhatsApp us
               </a>
             </div>
           </div>
           <div className="md:col-span-6">
-            <div className="bg-stone p-3 text-ink shadow-2xl">
+            <div className="bg-white p-3 text-ink shadow-2xl">
               <iframe
                 title="Map"
                 src="https://maps.google.com/maps?q=visakha%20sanur&t=m&z=15&output=embed"

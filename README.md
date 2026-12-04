@@ -10,5 +10,5 @@ Halaman: `/`, `/garden-villa`, `/pool-villa`, `/two-bedroom-pool-villa`, `/resta
 
 - Semua teks, foto, fasilitas villa: `lib/data.ts`
 - Menu & footer: `components/Header.tsx`, `components/Footer.tsx`
-- Warna & font: `app/globals.css`, `app/layout.tsx`
+- Warna (palet cream, gold, bronze, cocoa) & font: `app/globals.css`, `app/layout.tsx`
 - Gambar masih hotlink dari visakhasanur.com; pindahkan ke `public/` sebelum production.

@@ -25,18 +25,18 @@ export default function Restaurant() {
           <p className="mt-6 max-w-md leading-relaxed text-ink/75">
             It is in the main building of the resort, near the lobby entrance. Open for breakfast, lunch, dinner, or all three. In the afternoon, enjoy traditional Balinese snacks and drinks.
           </p>
-          <a href={BOOK_RESTO} className="mt-8 inline-block bg-jungle px-8 py-3 text-sm text-stone transition hover:bg-moss">Reserve a table</a>
+          <a href={BOOK_RESTO} className="mt-8 inline-block bg-gold px-8 py-3 text-sm font-medium text-ink transition hover:bg-ink hover:text-cream">Reserve a table</a>
         </div>
         <div className="relative md:col-span-6">
           <div className="relative aspect-[4/3] w-[85%] overflow-hidden"><Image src={img("2022/06/restaurant-1-1024x683.jpg")} alt="Restaurant interior" fill sizes="45vw" className="object-cover" /></div>
-          <div className="relative -mt-14 ml-auto aspect-[3/2] w-[55%] overflow-hidden border-8 border-stone"><Image src={img("2022/06/restaurant-3-1024x683.jpg")} alt="Dining area" fill sizes="30vw" className="object-cover" /></div>
+          <div className="relative -mt-14 ml-auto aspect-[3/2] w-[55%] overflow-hidden border-8 border-cream"><Image src={img("2022/06/restaurant-3-1024x683.jpg")} alt="Dining area" fill sizes="30vw" className="object-cover" /></div>
         </div>
       </section>
 
-      <section className="bg-jungle py-20 text-stone">
+      <section className="bg-sand py-20 text-ink">
         <div className="mx-auto grid max-w-7xl gap-10 px-6 md:grid-cols-3 md:px-12">
           {points.map(([t, d]) => (
-            <div key={t} className="border-t border-brass pt-5"><h3 className="font-display text-2xl">{t}</h3><p className="mt-2 text-sm text-stone/70">{d}</p></div>
+            <div key={t} className="border-t border-gold pt-5"><h3 className="font-display text-2xl">{t}</h3><p className="mt-2 text-sm text-ink/70">{d}</p></div>
           ))}
         </div>
       </section>

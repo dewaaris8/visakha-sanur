@@ -9,18 +9,15 @@ export default function Footer() {
   const telDigits = contact.hotline.replace(/\D/g, "");
 
   return (
-    <footer className="relative overflow-hidden bg-jungle text-stone">
-      {/* Garis aksen tipis di bagian paling atas */}
-      <div className="h-px w-full bg-gradient-to-r from-transparent via-brass/60 to-transparent" />
-
-      <div className="mx-auto max-w-7xl px-6 pb-10 pt-20 md:px-12 md:pt-28">
-        {/* Bagian atas: Hook editorial + CTA */}
-        <div className="flex flex-col justify-between gap-8 border-b border-stone/10 pb-14 md:flex-row md:items-end">
+    <footer className="border-t border-[#85591A]/20 bg-[#F6EBD6] text-[#1E241E]">
+      <div className="mx-auto max-w-7xl px-6 pt-16 md:px-12 md:pt-24">
+        {/* Bagian atas: Headline & CTA sejajar */}
+        <div className="flex flex-col justify-between gap-8 border-b border-[#85591A]/15 pb-12 md:flex-row md:items-end">
           <div className="max-w-xl">
-            <p className="text-[11px] uppercase tracking-[0.28em] text-brass">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#85591A]">
               Sanur · Bali
             </p>
-            <h2 className="mt-3 font-display text-4xl leading-[1.08] text-stone md:text-6xl">
+            <h2 className="mt-3 font-display text-4xl leading-[1.08] text-[#1E241E] md:text-5xl">
               A quiet sanctuary waiting to unfold.
             </h2>
           </div>
@@ -29,7 +26,7 @@ export default function Footer() {
             href={BOOK}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-4 border border-brass/70 bg-brass px-7 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-jungle transition duration-300 hover:bg-transparent hover:text-brass"
+            className="group inline-flex shrink-0 items-center gap-4 border border-[#85591A] bg-[#D3A55C] px-7 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-[#1E241E] transition duration-300 hover:bg-[#85591A] hover:text-[#FCF5E6]"
           >
             <span>Book your stay</span>
             <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -38,22 +35,24 @@ export default function Footer() {
           </a>
         </div>
 
-        {/* Bagian tengah: 3 kolom */}
-        <div className="grid gap-12 border-b border-stone/10 py-16 md:grid-cols-12 md:gap-8">
+        {/* Bagian tengah: 3 kolom lurus tanpa kotak berlebihan */}
+        <div className="grid gap-12 py-14 md:grid-cols-12 md:gap-8">
+          {/* Kolom 1: Brand & Social */}
           <div className="md:col-span-4">
-            <p className="font-display text-3xl text-stone">Visakha Sanur</p>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-stone/70">
+            <p className="font-display text-3xl text-[#85591A]">
+              Visakha Sanur
+            </p>
+            <p className="mt-3 max-w-xs text-sm leading-relaxed text-[#1E241E]/75">
               A mindful journey to the extraordinary, in the haven of Sanur.
             </p>
 
-            {/* Social Media Icons */}
-            <div className="mt-7 flex items-center gap-3">
+            <div className="mt-6 flex items-center gap-3">
               <a
                 href={contact.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram Visakha Sanur"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-stone/20 text-stone/80 transition duration-300 hover:border-brass hover:bg-brass/10 hover:text-brass"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#85591A]/25 bg-[#FCF5E6] text-[#85591A] transition duration-300 hover:border-[#85591A] hover:bg-[#D3A55C] hover:text-[#1E241E]"
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -75,7 +74,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook Visakha Sanur"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-stone/20 text-stone/80 transition duration-300 hover:border-brass hover:bg-brass/10 hover:text-brass"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#85591A]/25 bg-[#FCF5E6] text-[#85591A] transition duration-300 hover:border-[#85591A] hover:bg-[#D3A55C] hover:text-[#1E241E]"
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -92,21 +91,19 @@ export default function Footer() {
             </div>
           </div>
 
+          {/* Kolom 2: Explore */}
           <div className="md:col-span-3">
-            <div className="flex items-center gap-3">
-              <span className="h-px w-5 bg-brass" />
-              <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-brass">
-                Explore
-              </p>
-            </div>
-            <ul className="mt-5 space-y-3 text-sm text-stone/80">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#85591A]">
+              Explore
+            </p>
+            <ul className="mt-4 space-y-2.5 text-sm text-[#1E241E]/80">
               {links.map((l) => (
                 <li key={l.href}>
                   <Link
                     href={l.href!}
-                    className="group inline-flex items-center gap-2 transition hover:text-brass"
+                    className="group inline-flex items-center gap-2 transition hover:text-[#85591A]"
                   >
-                    <span className="h-px w-0 bg-brass transition-all duration-300 group-hover:w-3" />
+                    <span className="h-px w-0 bg-[#85591A] transition-all duration-300 group-hover:w-3" />
                     <span>{l.label}</span>
                   </Link>
                 </li>
@@ -114,44 +111,42 @@ export default function Footer() {
             </ul>
           </div>
 
+          {/* Kolom 3: Contact */}
           <div className="md:col-span-5">
-            <div className="flex items-center gap-3">
-              <span className="h-px w-5 bg-brass" />
-              <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-brass">
-                Get in touch
-              </p>
-            </div>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#85591A]">
+              Get in touch
+            </p>
 
-            <div className="mt-5 grid gap-5 text-sm text-stone/80 sm:grid-cols-2">
+            <div className="mt-4 grid gap-6 border-t border-[#85591A]/15 pt-4 text-sm text-[#1E241E]/80 sm:grid-cols-2">
               <div>
-                <p className="text-[11px] uppercase tracking-[0.18em] text-stone/45">
+                <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#85591A]/80">
                   Address
                 </p>
-                <p className="mt-1.5 leading-relaxed text-stone/80">
+                <p className="mt-1.5 leading-relaxed text-[#1E241E]/80">
                   {contact.address}
                 </p>
               </div>
 
-              <div className="space-y-2.5">
-                <p className="text-[11px] uppercase tracking-[0.18em] text-stone/45">
+              <div className="space-y-2">
+                <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#85591A]/80">
                   Direct Lines
                 </p>
                 <p>
-                  <span className="text-stone/50">WA · </span>
+                  <span className="text-[#1E241E]/55">WA · </span>
                   <a
                     href={`https://wa.me/${waDigits}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="underline decoration-stone/25 underline-offset-4 transition hover:decoration-brass hover:text-brass"
+                    className="underline decoration-[#85591A]/35 underline-offset-4 transition hover:decoration-[#85591A] hover:text-[#85591A]"
                   >
                     {contact.mobile}
                   </a>
                 </p>
                 <p>
-                  <span className="text-stone/50">Tel · </span>
+                  <span className="text-[#1E241E]/55">Tel · </span>
                   <a
                     href={`tel:+${telDigits}`}
-                    className="underline decoration-stone/25 underline-offset-4 transition hover:decoration-brass hover:text-brass"
+                    className="underline decoration-[#85591A]/35 underline-offset-4 transition hover:decoration-[#85591A] hover:text-[#85591A]"
                   >
                     {contact.hotline}
                   </a>
@@ -159,7 +154,7 @@ export default function Footer() {
                 <p>
                   <a
                     href={`mailto:${contact.email}`}
-                    className="underline decoration-stone/25 underline-offset-4 transition hover:decoration-brass hover:text-brass"
+                    className="underline decoration-[#85591A]/35 underline-offset-4 transition hover:decoration-[#85591A] hover:text-[#85591A]"
                   >
                     {contact.email}
                   </a>
@@ -168,9 +163,11 @@ export default function Footer() {
             </div>
           </div>
         </div>
+      </div>
 
-        {/* Bagian bawah */}
-        <div className="flex flex-col items-center justify-between gap-4 pt-7 text-xs text-stone/50 sm:flex-row">
+      {/* Bar bawah penuh selebar layar dengan warna gold (#D3A55C) */}
+      <div className="bg-[#D3A55C] px-6 py-4 text-xs font-medium text-[#1E241E] md:px-12">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 sm:flex-row">
           <p>
             © {new Date().getFullYear()} Visakha Sanur. All rights reserved.
           </p>

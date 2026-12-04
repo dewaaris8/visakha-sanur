@@ -1,25 +1,25 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-jungle: #16251f;
-  --color-moss: #2c4a3c;
-  --color-stone: #efede8;
-  --color-sand: #d9d3c7;
-  --color-brass: #b8925a;
-  --color-ink: #1b1f1d;
+  --color-cream: #FFFAF4;
+  --color-sand: #F4E8D8;
+  --color-gold: #D9AD6E;
+  --color-bronze: #96691F;
+  --color-cocoa: #2B1B12;
+  --color-ink: #2B1B12;
   --font-display: var(--font-playfair), Georgia, serif;
   --font-sans: var(--font-poppins), system-ui, sans-serif;
 }
 
 html { scroll-behavior: smooth; }
 body { overflow-x: hidden; }
-body { background: var(--color-stone); color: var(--color-ink); font-family: var(--font-sans); }
+body { background: var(--color-cream); color: var(--color-ink); font-family: var(--font-sans); }
 
 /* satu-satunya motion otomatis: hero perlahan zoom */
 @keyframes drift { from { transform: scale(1.08); } to { transform: scale(1); } }
 .hero-drift { animation: drift 14s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .hero-drift { animation: none; } }
 
-:focus-visible { outline: 2px solid var(--color-brass); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--color-bronze); outline-offset: 3px; }
 
 .font-display { letter-spacing: -0.01em; }

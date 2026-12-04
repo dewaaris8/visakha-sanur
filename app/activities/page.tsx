@@ -44,7 +44,6 @@ export default function Activities() {
         text="Slow mornings, Balinese traditions and day trips from one central base."
       />
 
-      {/* Kamaya Spa */}
       <section className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 md:grid-cols-12 md:px-12 md:py-32">
         <div className="relative aspect-[4/3] overflow-hidden md:col-span-7">
           <Image
@@ -64,15 +63,14 @@ export default function Activities() {
           </p>
           <a
             href={BOOK_SPA}
-            className="mt-8 inline-block bg-jungle px-8 py-3 text-sm text-stone transition hover:bg-moss"
+            className="mt-8 inline-block bg-gold px-8 py-3 text-sm font-medium text-ink transition hover:bg-ink hover:text-cream"
           >
             Book the spa
           </a>
         </div>
       </section>
 
-      {/* Cultural & Outdoor */}
-      <section className="bg-jungle py-24 text-stone md:py-32">
+      <section className="bg-sand py-24 text-ink md:py-32">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 md:grid-cols-2 md:px-12">
           <div>
             <div className="relative aspect-[3/2] overflow-hidden">
@@ -87,7 +85,7 @@ export default function Activities() {
             <h3 className="mt-6 font-display text-3xl">
               Learn something Balinese
             </h3>
-            <p className="mt-3 max-w-md text-stone/75">
+            <p className="mt-3 max-w-md text-ink/70">
               Play the gamelan, the local musical instrument, make flower
               arrangements, or cook Balinese dishes.
             </p>
@@ -103,7 +101,7 @@ export default function Activities() {
               />
             </div>
             <h3 className="mt-6 font-display text-3xl">Go further afield</h3>
-            <p className="mt-3 max-w-md text-stone/75">
+            <p className="mt-3 max-w-md text-ink/70">
               Island cruises, trekking and diving trips can be arranged at our
               tour desk.
             </p>
