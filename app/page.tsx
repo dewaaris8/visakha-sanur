@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Gallery from "@/components/Gallery";
 import { BOOK, WA, contact, img, villas } from "@/lib/data";
+import RoomShowcase from "@/components/RoomShowcase";
 
 const L = {
   pool: img("2022/06/Public-Pool-Evening-View-1-1024x683.jpg"),
@@ -93,71 +94,9 @@ export default function Home() {
       <section className="bg-sand py-24 text-ink md:py-36">
         <div className="mx-auto max-w-7xl px-6 md:px-12">
           <h2 className="max-w-2xl font-display text-4xl md:text-6xl">
-            Three ways to stay
+            Six ways to stay
           </h2>
-          <div className="mt-20 space-y-28 md:space-y-40">
-            {villas.map((v, i) => (
-              <article
-                key={v.slug}
-                className={`grid items-center gap-10 md:grid-cols-12 ${i % 2 ? "md:[&>div:first-child]:order-2" : ""}`}
-              >
-                <div className="md:col-span-7">
-                  <div className="grid grid-cols-5 gap-3">
-                    <Link
-                      href={`/${v.slug}`}
-                      className="relative col-span-3 aspect-[3/4] overflow-hidden"
-                    >
-                      <Image
-                        src={v.card}
-                        alt={v.name}
-                        fill
-                        sizes="(min-width:768px) 30vw, 60vw"
-                        className="object-cover"
-                      />
-                    </Link>
-                    <div className="col-span-2 grid gap-3">
-                      {v.images.slice(2, 4).map((s) => (
-                        <div
-                          key={s}
-                          className="relative aspect-[4/5] overflow-hidden"
-                        >
-                          <Image
-                            src={s}
-                            alt={`${v.name} detail`}
-                            fill
-                            sizes="20vw"
-                            className="object-cover"
-                          />
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-                <div className="md:col-span-5 md:px-6">
-                  <h3 className="font-display text-4xl md:text-5xl">
-                    {v.name}
-                  </h3>
-                  <p className="mt-5 max-w-md leading-relaxed text-ink/70">
-                    {v.intro}
-                  </p>
-                  <dl className="mt-6 grid grid-cols-3 gap-4 border-y border-ink/15 py-4 text-sm">
-                    {v.stats.slice(0, 3).map(([a, b]) => (
-                      <div key={b}>
-                        <dt className="font-display text-2xl">{a}</dt>
-                        <dd className="text-ink/60">{b}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                  <Link
-                    href={`/${v.slug}`}
-                    className="mt-8 inline-block border-b border-bronze pb-1 text-sm text-bronze"
-                  >
-                    See the {v.name}
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
+          <RoomShowcase items={villas} />
         </div>
       </section>
 
@@ -231,7 +170,7 @@ export default function Home() {
               Arrive when it suits you. Early check-in and late check-out are
               available on request, subject to availability.
             </p>
-            <dl className="mt-12 grid grid-cols-3 border-y border-ink/15 text-center">
+            <dl className="mt-12 grid grid-cols-3  border-ink/15 text-center">
               {[
                 ["2 PM", "Check-in from, until midnight"],
                 ["12 PM", "Check-out"],
@@ -269,7 +208,7 @@ export default function Home() {
                 title="Map"
                 src="https://maps.google.com/maps?q=visakha%20sanur&t=m&z=15&output=embed"
                 loading="lazy"
-                className="h-72 w-full border-0 grayscale"
+                className="h-72 w-full border-0"
               />
               <div className="grid gap-x-8 gap-y-5 p-6 text-sm sm:grid-cols-2">
                 <div className="sm:col-span-2">

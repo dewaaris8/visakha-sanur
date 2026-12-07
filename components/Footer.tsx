@@ -171,7 +171,7 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} Visakha Sanur. All rights reserved.
           </p>
-          <p>Managed by Puri Villas Indonesia</p>
+          <p>Managed by Puri Signatures</p>
         </div>
       </div>
     </footer>
